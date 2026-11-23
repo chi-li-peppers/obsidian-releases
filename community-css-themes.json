@@ -7440,5 +7440,12 @@
     "repo": "rillmind/obsidian-vinho",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Popcorn",
+    "author": "David",
+    "repo": "chi-li-peppers/obsidian-popcorn",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
