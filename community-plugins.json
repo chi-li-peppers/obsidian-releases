@@ -76725,5 +76725,12 @@
     "author": "kevin",
     "description": "Turn pasted URLs into titled Markdown links, with a browser-session fallback for sites that reject ordinary requests. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "cantbeblank96/Session_Link_Titles"
+  },
+  {
+    "id": "bases-sheets-sync",
+    "name": "Bases Sheets Sync",
+    "author": "David",
+    "description": "Two-way sync between Bases and Google Sheets. Pull rows into notes, push frontmatter updates, and preview conflicts.",
+    "repo": "chi-li-peppers/obsidian-bases-sheets-sync"
   }
 ]
