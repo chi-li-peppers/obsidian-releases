@@ -76725,5 +76725,12 @@
     "author": "kevin",
     "description": "Turn pasted URLs into titled Markdown links, with a browser-session fallback for sites that reject ordinary requests. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "cantbeblank96/Session_Link_Titles"
+  },
+  {
+    "id": "clip-reader",
+    "name": "ClipReader",
+    "author": "David",
+    "description": "Read-it-later reader for Web Clipper articles with reading queue, progress tracking, color highlights, and margin notes.",
+    "repo": "chi-li-peppers/obsidian-clip-reader"
   }
 ]
